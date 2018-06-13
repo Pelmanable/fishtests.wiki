@@ -1,0 +1,1 @@
+This is project, wich can print "HELLO WORLD" after running
